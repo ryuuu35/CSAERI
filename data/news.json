@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-11-28T15:51:39.118Z",
-  "checked": "2026-11-28T15:51:39.118Z",
+  "updated": "2026-11-28T16:53:45.632Z",
+  "checked": "2026-11-28T16:53:45.632Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,13 +26,13 @@
   ],
   "items": [
     {
-      "source": "경향신문",
-      "mark": "경",
-      "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "부산 북항 친수공원 상어 '부캉이' 차단막 내달 1일 철거",
       "date": "2026. 11. 28.",
-      "published": "2026-11-28T01:06:00.000Z",
-      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어",
-      "url": "https://www.khan.co.kr/article/202611281006001"
+      "published": "2026-11-27T22:01:01.000Z",
+      "snippet": "(부산=연합뉴스) 이영재 기자 = 부산 북항 친수공원 인공 수로에 들어와 한 달 넘게 머무르다 떠난 상어 '부캉이'의 재진입을 막으려고 당국이 ...",
+      "url": "https://www.yna.co.kr/view/AKR20261127075100051"
     },
     {
       "source": "부산일보",
