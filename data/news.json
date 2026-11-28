@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-11-28T14:08:28.891Z",
-  "checked": "2026-11-28T14:08:28.891Z",
+  "updated": "2026-11-28T15:51:39.118Z",
+  "checked": "2026-11-28T15:51:39.118Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "국제신문",
-      "mark": "국",
-      "title": "상어 `부캉이` 재진입 차단막 내달 1일 철거",
+      "source": "부산일보",
+      "mark": "부",
+      "title": "부캉이 따뜻한 남쪽 바다로 떠났나… 북항 차단막도 걷는다",
       "date": "2026. 11. 28.",
-      "published": "2026-11-28T00:24:00.000Z",
+      "published": "2026-11-28T02:18:16.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcU1TYU9hYW9GeUVUZ0MycVdLeGgyMkVSWUxKcWxib3hlTkplQko0UWZiazVHRExmUE9LeTFuTlJYUzNZai1SeVkxMWw4amtKS1diSTVkRWlIbUNlQ0M0ZFFHVEZ0RFJnMkJ6bE1iY0gtM0V6MnNNLThfUDdWY0x6S25PSk5hTGdHYnl1RDQxZXlVbGV2SnJIdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbXZEdHUyRXRObjBra0RCUThUX3ZvME1uWFlWQU5yX0N5dEo4WW5oTE45c1ZrUTVMdFg3a3lCUHNrSV9CUWkzSm5KajZsNnNUWHo2amQyaXBURUxqU1U1RXhQYV9lb0pISkFyTWhhQy10NzRGVllR?oc=5"
     }
   ]
 }
