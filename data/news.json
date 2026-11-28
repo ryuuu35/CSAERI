@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-11-28T18:55:35.985Z",
-  "checked": "2026-11-28T18:55:35.985Z",
+  "updated": "2026-11-28T19:57:21.338Z",
+  "checked": "2026-11-28T19:57:21.338Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -15,13 +15,13 @@
       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6857792_37012.html"
     },
     {
-      "source": "조선일보",
-      "mark": "조",
-      "title": "그물망 뚫고 다시 돌아온 부캉이… 수로가 집처럼 편해졌을까",
-      "date": "2026. 10. 23.",
-      "published": "2026-10-23T07:00:00.000Z",
-      "snippet": "부산 북항 수로에 장기 체류 중인 멸종 위기종 흑상어 부캉이를 바다로 방생하려는 노력이 이어지고 있습니다. 여러 차례의 시도에도 부캉이가 수로로 되돌아오면서, 전문가들은 수온과 환경 적응 등을 원인으로 분석하고 있습니다. 건강 악화가 우려되는 가운데 수온 하락에 따른 자연스러운 이동을 기대하는 상황입니다.",
-      "url": "https://www.chosun.com/kid/kid_literacy/2026/10/22/QZ6DK6YHBJAC5ASBM3G76A2ADY/"
+      "source": "뉴시스",
+      "mark": "뉴",
+      "title": "닷새째 부산 수로 맴도는 상어 '부캉이'…이유는?",
+      "date": "2026. 9. 22.",
+      "published": "2026-09-22T07:00:00.000Z",
+      "snippet": "[서울=뉴시스]우은식 기자, 김선우 인턴기자 = 지난 18일 부산 북항 친수공원에서 상어가 발견된 가운데 앞으로도 남쪽 해역에서 서식하던 상어들의 북상이 이어질 수 있다는 전문가 분석이 나왔다.부산시 등에 따르면 북항 친수공원에 출몰한 상어는 무태상어로 추정된다. 무태상어는 태평양과 대서양, 인도양에 주로 서식하며 공격 위험성이 있는 어종으로 분류된다.김상..",
+      "url": "https://www.newsis.com/view/NISX20260922_0003800202"
     }
   ],
   "items": [
@@ -35,13 +35,13 @@
       "url": "https://www.yna.co.kr/view/AKR20261127075100051"
     },
     {
-      "source": "부산일보",
-      "mark": "부",
-      "title": "부캉이 따뜻한 남쪽 바다로 떠났나… 북항 차단막도 걷는다",
+      "source": "국제신문",
+      "mark": "국",
+      "title": "상어 `부캉이` 재진입 차단막 내달 1일 철거",
       "date": "2026. 11. 28.",
-      "published": "2026-11-28T02:18:16.000Z",
+      "published": "2026-11-28T00:24:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EbXZEdHUyRXRObjBra0RCUThUX3ZvME1uWFlWQU5yX0N5dEo4WW5oTE45c1ZrUTVMdFg3a3lCUHNrSV9CUWkzSm5KajZsNnNUWHo2amQyaXBURUxqU1U1RXhQYV9lb0pISkFyTWhhQy10NzRGVllR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcU1TYU9hYW9GeUVUZ0MycVdLeGgyMkVSWUxKcWxib3hlTkplQko0UWZiazVHRExmUE9LeTFuTlJYUzNZai1SeVkxMWw4amtKS1diSTVkRWlIbUNlQ0M0ZFFHVEZ0RFJnMkJ6bE1iY0gtM0V6MnNNLThfUDdWY0x6S25PSk5hTGdHYnl1RDQxZXlVbGV2SnJIdw?oc=5"
     }
   ]
 }
