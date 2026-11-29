@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-11-29T22:53:04.925Z",
-  "checked": "2026-11-29T22:53:04.925Z",
+  "updated": "2026-11-29T23:51:37.368Z",
+  "checked": "2026-11-29T23:51:37.368Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.donga.com/news/Society/article/all/20261128/135106928/1"
     },
     {
-      "source": "경향신문",
-      "mark": "경",
-      "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
-      "date": "2026. 11. 28.",
-      "published": "2026-11-28T01:06:00.000Z",
-      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어",
-      "url": "https://www.khan.co.kr/article/202611281006001"
+      "source": "베타뉴스",
+      "mark": "베",
+      "title": "[부산시설공단] 흑상어 '부캉이' 가족 생태교육 종료…참여 126명·만족도 97.6%",
+      "date": "2026. 11. 30.",
+      "published": "2026-11-29T23:44:42.000Z",
+      "snippet": "북항친수공원에서 열린 가족 참여형 생태교육",
+      "url": "https://www.betanews.net/article/view/beta202611300008"
     }
   ]
 }
