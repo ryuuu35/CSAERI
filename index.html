@@ -229,9 +229,11 @@ a{color:inherit; text-decoration:none}
 /* 4. 새리(CSAERI)란? */
 .about-text{
   flex:1; width:100%; max-width:40em; margin:calc(var(--u) * 2.6) auto calc(var(--u) * 2); word-break:keep-all;
+  display:flex; flex-direction:column; justify-content:center;   /* 남는 높이에서 문단 묶음을 세로 가운데로 */
   text-align:center; font-size:max(calc(var(--u) * 1.06), 13px); font-weight:300; line-height:1.9; letter-spacing:-.02em; color:var(--ink);
 }
 .about-text p{margin:0 0 1.1em; text-wrap:pretty}
+.about-text p:last-child{margin-bottom:0}
 .about-text strong{font-weight:500; color:#6fabc2}
 .about-text .lead{display:inline-block; margin-bottom:.15em; font-size:1.15em; font-weight:700; letter-spacing:-.03em}
 .about-text .hl{font-style:normal; font-weight:500; color:#6fabc2}
