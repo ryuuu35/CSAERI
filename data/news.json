@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-11-29T23:51:37.368Z",
-  "checked": "2026-11-29T23:51:37.368Z",
+  "updated": "2026-11-30T03:06:06.918Z",
+  "checked": "2026-11-30T03:06:06.918Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.donga.com/news/Society/article/all/20261128/135106928/1"
     },
     {
-      "source": "베타뉴스",
-      "mark": "베",
-      "title": "[부산시설공단] 흑상어 '부캉이' 가족 생태교육 종료…참여 126명·만족도 97.6%",
-      "date": "2026. 11. 30.",
-      "published": "2026-11-29T23:44:42.000Z",
-      "snippet": "북항친수공원에서 열린 가족 참여형 생태교육",
-      "url": "https://www.betanews.net/article/view/beta202611300008"
+      "source": "경향신문",
+      "mark": "경",
+      "title": "‘부캉이’ 인기에 명예홍보대사 위촉했던 부산시···“해수욕장 출몰은 안 돼” 상어 퇴치장비 도입 추진",
+      "date": "2026. 11. 17.",
+      "published": "2026-11-17T08:00:00.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lNGlZOHV4b1Q3ckdyZ2VWZllwMDZaUkNfdUZhUnB1ZWQ5d0pFRHU3UlhrRGVrd0E3SmN0SDU4dDVnQ0tvLUV5UTAzYUo5Wkw3ZzdqbUpKOEJaUdIBX0FVX3lxTE5pSzI4eU9sUmQ0V2lhbnN3UVZxdXBETkdUdnJ3dHNTcFJwb2NGYVozOXp5ZUVfc2pfUXZ6UkZ2UjIwU0dPZzBVQkh0RXZJRUZpSU9ldVA0OTV6WDNrV3lB?oc=5"
     }
   ]
 }
