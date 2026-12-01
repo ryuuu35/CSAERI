@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-01T01:47:22.921Z",
-  "checked": "2026-12-01T01:47:22.921Z",
+  "updated": "2026-12-01T04:03:34.442Z",
+  "checked": "2026-12-01T04:03:34.442Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "국제신문",
-      "mark": "국",
-      "title": "부산시설공단, 북항친수공원서 ‘부캉이와 함께한 푸른 바다 지키기’ 성료",
-      "date": "2026. 11. 30.",
-      "published": "2026-11-30T02:38:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMW9Jc1VxTkZ3WHEzTHNneWNnS0JiNU9DNUswUnhOSlVmZEdxdXM4RmZjckRkY0hEQms4N0UtOUVwZEh0TDY5V2VLX2QyR0FiWmJaUVRCN3dFR3VIZXBISTVjUmtYc1pjOUhTNkxJdVVablJuNXlaRVNtMDFnbU9aclV3czhXTE8zZ1liUXZn?oc=5"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "'부캉이' 떠난 부산 북항 친수공원의 재진입 차단막 철거",
+      "date": "2026. 12. 1.",
+      "published": "2026-12-01T01:31:17.000Z",
+      "snippet": "(부산=연합뉴스) 이영재 기자 = 부산 북항 친수공원 인공 수로에 한 달 넘게 머무르다 떠난 상어 '부캉이'가 다시 돌아오는 것을 막기 위해 쳐...",
+      "url": "https://www.yna.co.kr/view/AKR20261201071900051"
     },
     {
-      "source": "경향신문",
-      "mark": "경",
-      "title": "‘부캉이’ 인기에 명예홍보대사 위촉했던 부산시···“해수욕장 출몰은 안 돼” 상어 퇴치장비 도입 추진",
-      "date": "2026. 11. 17.",
-      "published": "2026-11-17T08:00:00.000Z",
+      "source": "국제신문",
+      "mark": "국",
+      "title": "‘부캉이’ 떠난 부산 북항 친수공원, 재진입 차단막 철거",
+      "date": "2026. 12. 1.",
+      "published": "2026-12-01T02:07:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lNGlZOHV4b1Q3ckdyZ2VWZllwMDZaUkNfdUZhUnB1ZWQ5d0pFRHU3UlhrRGVrd0E3SmN0SDU4dDVnQ0tvLUV5UTAzYUo5Wkw3ZzdqbUpKOEJaUdIBX0FVX3lxTE5pSzI4eU9sUmQ0V2lhbnN3UVZxdXBETkdUdnJ3dHNTcFJwb2NGYVozOXp5ZUVfc2pfUXZ6UkZ2UjIwU0dPZzBVQkh0RXZJRUZpSU9ldVA0OTV6WDNrV3lB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMDF0Ym9LY1d4d0RQcy1zTWJuQ2pUYmtrMGhvZHdhMUE1TTNGWVBOTWpKWmE4bC1JanVfUmh4R0xvekU1MVFoUndsRmpDd05YdWhMbndvYmxEU2tMeEZ6bURYUlI2MExMMHJfZFF0RjFhZll0amNiSDZpMklHTV9VWDlnMXAyOWlodS1LeVpn?oc=5"
     }
   ]
 }
