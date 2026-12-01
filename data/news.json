@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-01T12:18:05.969Z",
-  "checked": "2026-12-01T12:18:05.969Z",
+  "updated": "2026-12-01T15:18:28.756Z",
+  "checked": "2026-12-01T15:18:28.756Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.yna.co.kr/view/AKR20261201071900051"
     },
     {
-      "source": "부산경남대표방송 KNN 뉴스",
-      "mark": "부",
-      "title": "북항 친수공원 부캉이 재진입 차단막 철거",
+      "source": "국제신문",
+      "mark": "국",
+      "title": "‘부캉이 그물’ 철거",
       "date": "2026. 12. 1.",
-      "published": "2026-12-01T08:30:00.000Z",
-      "snippet": "부산 북항 친수공원 인공 수로에 한 달 넘게 머무르다 떠난 상어 부캉이가 다시 돌아오는 것을 막기 위한 차단막이 오늘(1) 철거됐습니다.",
-      "url": "https://news.knn.co.kr/news/article/195178"
+      "published": "2026-12-01T10:38:00.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVkJyTW9QeVRZZnNNZTBRWWgyMkFibDFpWjZpeDA4SENDVkV1NVNiRU9OY20zWWRmMm5taU9vaGkyQVBpLWl1WUlQRkp5aHpXWTZWQmx2X2NGTU5Qak42UkZma1FyenRka0szQVJOckxSc1dkNXhFb1ZVdUFBTzVTdzFncXdlY0dENC01ZjY0YlkyOW5Y?oc=5"
     }
   ]
 }
