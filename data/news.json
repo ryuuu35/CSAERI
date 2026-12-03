@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-03T02:25:06.706Z",
-  "checked": "2026-12-03T02:25:06.706Z",
+  "updated": "2026-12-03T05:14:12.716Z",
+  "checked": "2026-12-03T05:14:12.716Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzVPZEhsZ0pVR09LZmJNN09fa014TnQxYmk4V05JYzF2TDdwLTYySHQyR0lCd3lqdXhkZEs2VXdYV0Z4ZlozQXdTald1UGxBN3hnMUlsUDR3LTRUd2t3eVNsTm9DbndHdXRDSVRQSlNkSG9CYlpCaHQySk1iMnVtakVBSWZzTjFHb3lXZg?oc=5"
     },
     {
-      "source": "국토일보",
-      "mark": "국",
-      "title": "부산시설공단, 북항친수공원에 흑상어 '부캉이' 사진 전시형 포토존 조성",
+      "source": "한겨레",
+      "mark": "한",
+      "title": "부캉이는 떠났지만…산호초 위 걷는 상어, 어둠서 빛나는 상어",
       "date": "2026. 12. 2.",
-      "published": "2026-12-02T11:43:21.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGUUxhLXY1dHdZdGo1NHdrY1pwZWNpTm1xMzZqX0xfS3gwOVp2R1NYS25lTUNvdkVYSlRwajAwVlllWVZyNmFhQ0NfVlZCRDJCQU1sTFI1Z0NIZXROUmd0NUlvdw?oc=5"
+      "published": "2026-12-02T11:15:00.000Z",
+      "snippet": "영화 속에서는 종종 무시무시하게 그려지지만, 상어는 인간의 남획으로 심각한 멸종위기에 처한 동물이다. 세계자연보전연맹(IUCN)에 따르면, 전세계 상어와 가오리, 은상어 등 연골어류의 3분의 1이 위기에 놓여 있다. 바다에서 가장 큰 물고기인 고래상어부터 지느러미를 이",
+      "url": "https://www.hani.co.kr/arti/animalpeople/wild_animal/1290004.html"
     }
   ]
 }
