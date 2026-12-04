@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-04T02:20:51.976Z",
-  "checked": "2026-12-04T02:20:51.976Z",
+  "updated": "2026-12-04T04:21:49.622Z",
+  "checked": "2026-12-04T04:21:49.622Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -15,25 +15,16 @@
       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6857792_37012.html"
     },
     {
-      "source": "조선일보",
-      "mark": "조",
-      "title": "그물망 뚫고 다시 돌아온 부캉이… 수로가 집처럼 편해졌을까",
-      "date": "2026. 10. 23.",
-      "published": "2026-10-23T07:00:00.000Z",
-      "snippet": "부산 북항 수로에 장기 체류 중인 멸종 위기종 흑상어 부캉이를 바다로 방생하려는 노력이 이어지고 있습니다. 여러 차례의 시도에도 부캉이가 수로로 되돌아오면서, 전문가들은 수온과 환경 적응 등을 원인으로 분석하고 있습니다. 건강 악화가 우려되는 가운데 수온 하락에 따른 자연스러운 이동을 기대하는 상황입니다.",
-      "url": "https://www.chosun.com/kid/kid_literacy/2026/10/22/QZ6DK6YHBJAC5ASBM3G76A2ADY/"
+      "source": "뉴시스",
+      "mark": "뉴",
+      "title": "닷새째 부산 수로 맴도는 상어 '부캉이'…이유는?",
+      "date": "2026. 9. 22.",
+      "published": "2026-09-22T07:00:00.000Z",
+      "snippet": "[서울=뉴시스]우은식 기자, 김선우 인턴기자 = 지난 18일 부산 북항 친수공원에서 상어가 발견된 가운데 앞으로도 남쪽 해역에서 서식하던 상어들의 북상이 이어질 수 있다는 전문가 분석이 나왔다.부산시 등에 따르면 북항 친수공원에 출몰한 상어는 무태상어로 추정된다. 무태상어는 태평양과 대서양, 인도양에 주로 서식하며 공격 위험성이 있는 어종으로 분류된다.김상..",
+      "url": "https://www.newsis.com/view/NISX20260922_0003800202"
     }
   ],
   "items": [
-    {
-      "source": "대전일보",
-      "mark": "대",
-      "title": "[한밭춘추] 부캉이가 남겨놓은 과제",
-      "date": "2026. 12. 4.",
-      "published": "2026-12-03T22:00:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UUURxZTlXOUQ3Ukhud3ZHam9XWWpYTlU4TjVLVlB3OExkX20tVklUZ28wcU1kNzlsVHlEd2o4SUc4eW9LRVE0T0ZiQUYydDJDaDRlZTFhbWlZdllmcFdEc3ZKNTRtamNmUU9sa1E4d9IBc0FVX3lxTE5aOEpsZjhLRWZscUNiUV91aHZYeC00WjRiODhhWDRMTmpVX0VWd1Z3Mi1EcFhIekIxS3R3VDkyWUQzM21ieG5CakNHT01FT2RtNUpmd2trQWVJS0ZManN3VXFIUTlzM0IwRzVGY3BiTVhWanM?oc=5"
-    },
     {
       "source": "문화일보",
       "mark": "문",
@@ -42,6 +33,15 @@
       "published": "2026-12-04T00:28:51.000Z",
       "snippet": "부산=이승륜 기자 부산 북항친수공원 수로에 나타나 시민들의 관심을 한 몸에 받았던 흑상어 ‘부캉이’가 바다를 넘어 육지의 온천문화 홍보에까지 나섰다. 부산시 명예홍보대사가 된 부캉이가 도시브랜드 홍보 무대로 활동 영역을 넓히면서 부산의 대표 소통캐릭터인 ‘부기’의 위상",
       "url": "https://www.munhwa.com/article/11636207"
+    },
+    {
+      "source": "YTN 사이언스",
+      "mark": "Y",
+      "title": "'부캉이' 차단 그물 철거...\"해양생물 이동 고려\"",
+      "date": "2026. 12. 2.",
+      "published": "2026-12-02T02:14:28.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzVPZEhsZ0pVR09LZmJNN09fa014TnQxYmk4V05JYzF2TDdwLTYySHQyR0lCd3lqdXhkZEs2VXdYV0Z4ZlozQXdTald1UGxBN3hnMUlsUDR3LTRUd2t3eVNsTm9DbndHdXRDSVRQSlNkSG9CYlpCaHQySk1iMnVtakVBSWZzTjFHb3lXZg?oc=5"
     }
   ]
 }
