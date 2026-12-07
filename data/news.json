@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-06T19:58:41.133Z",
-  "checked": "2026-12-06T19:58:41.133Z",
+  "updated": "2026-12-07T03:03:58.351Z",
+  "checked": "2026-12-07T03:03:58.351Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "연합뉴스",
-      "mark": "연",
-      "title": "북항친수공원 부캉이 떠나자 방문객 뚝…예전 수준으로",
-      "date": "2026. 11. 26.",
-      "published": "2026-11-26T08:00:00.000Z",
-      "snippet": "(부산=연합뉴스) 손형주 기자 = 국민상어 '부캉이'가 떠나자 부산 북항친수공원의 모습도 예전으로 돌아갔다.",
-      "url": "https://www.yna.co.kr/view/AKR20261126061900051"
+      "source": "아시아경제",
+      "mark": "아",
+      "title": "AI가 만든 부산 이야기… '부캉이' 영상공모전 애니메이션 대상",
+      "date": "2026. 12. 7.",
+      "published": "2026-12-07T01:54:02.000Z",
+      "snippet": "부산의 마스코트 부캉이가 인공지능(AI) 애니메이션으로 다시 태어났다.",
+      "url": "https://view.asiae.co.kr/article/2026120710540291462"
     }
   ]
 }
