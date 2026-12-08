@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-07T21:00:17.075Z",
-  "checked": "2026-12-07T21:00:17.075Z",
+  "updated": "2026-12-08T02:00:14.909Z",
+  "checked": "2026-12-08T02:00:14.909Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -15,13 +15,13 @@
       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6857792_37012.html"
     },
     {
-      "source": "시사프리즘",
-      "mark": "시",
-      "title": "바다로 나갔다 돌아온 ‘부캉이’…흑상어는 왜 북항으로 돌아오나",
-      "date": "2026. 10. 22.",
-      "published": "2026-10-22T07:00:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YMVU2WTJoSXlmZDM0dDBFNXFpMTV1MnNEZkNHN210WmhWVUR0LUsySUw5dFRweHVnS2JKaUVGdHk3empDOVloZHRuUkJhVHhFa1BBaklKRkxEeWROSEZBNUJDekNTREZC?oc=5"
+      "source": "뉴시스",
+      "mark": "뉴",
+      "title": "닷새째 부산 수로 맴도는 상어 '부캉이'…이유는?",
+      "date": "2026. 9. 22.",
+      "published": "2026-09-22T07:00:00.000Z",
+      "snippet": "[서울=뉴시스]우은식 기자, 김선우 인턴기자 = 지난 18일 부산 북항 친수공원에서 상어가 발견된 가운데 앞으로도 남쪽 해역에서 서식하던 상어들의 북상이 이어질 수 있다는 전문가 분석이 나왔다.부산시 등에 따르면 북항 친수공원에 출몰한 상어는 무태상어로 추정된다. 무태상어는 태평양과 대서양, 인도양에 주로 서식하며 공격 위험성이 있는 어종으로 분류된다.김상..",
+      "url": "https://www.newsis.com/view/NISX20260922_0003800202"
     }
   ],
   "items": [
@@ -31,17 +31,17 @@
       "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
       "date": "2026. 11. 28.",
       "published": "2026-11-28T01:06:00.000Z",
-      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어",
+      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어 '부캉이'의 인공수로 재진입을 막기 위해 설치해 놓은 차단막이 다음달 1일 철거된다. 28일 연합뉴스에 따르면 부산항만공사 등 관계 기관은 오는 1일 친수공원 인공수로 내에 설치된 차단막을 모두 걷어낼 예정이다. 관계기관은 지난달 21일 부캉이를 부산항 1부두 방면으로 유도한 뒤 인공수로에 다시 진입하지 못하도록 여러 겹의 차단막을 설치했다.",
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
       "source": "부산일보",
       "mark": "부",
-      "title": "부산 북항 떠난 ‘부캉이’ 공공브랜드대상 남겼다",
-      "date": "2026. 11. 22.",
-      "published": "2026-11-22T08:00:00.000Z",
+      "title": "[영상] 마스코트 부캉이 떠난 북항, 발길 `뚝`… 다시 `북 ~ 휑`",
+      "date": "2026. 11. 25.",
+      "published": "2026-11-25T11:00:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5aZ1FpS0N3S3lxLUlCak8wU2Q3SmVfb1VlOUl0cnBPYzhxR0VIX1B0a2U2UUo0LTU4dkFFbDZGODRjV2NPbkZoVU93RlJKbjI2Yk1rM1R4OUJHR055UDFXMERjNXBHVUszejdoYUducWZ1VDVaYkJaNQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBQ1NhaFZGWG03WkhGaWNDal9OeUhSc2NPOGVmb3dWdFJQckYzd1ZiZFkwaGdIb3dIWWJRVnZPalVBT2JlVjJaRFI3YTBaVzBiMDBCdDlkbWFJR2d1UHdNbUw5QzFqRkMwNi1vT0Fobi1yREttakdfUA?oc=5"
     }
   ]
 }
