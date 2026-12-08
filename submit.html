@@ -117,6 +117,10 @@
   .drop img[hidden], .drop-text[hidden] { display: none; }
   .drop-text { font-size: 14px; color: var(--muted); line-height: 1.7; pointer-events: none; }
   .drop-text b { color: var(--text); font-weight: 500; }
+  .drop-note { display: inline-block; margin-top: 6px; font-size: 12.5px; color: var(--warn); opacity: .9; }
+  .form-alt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 12px;
+    margin: 12px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); word-break: keep-all; }
+  .form-alt .btn { text-decoration: none; flex: none; }
 
   /* 날짜·시간 */
   .dt { position: relative; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -307,7 +311,7 @@
         <div class="sub-title">2-2. 동영상 업로드 <span class="req">*</span></div>
         <label class="drop drop-video" for="video">
           <input type="file" id="video" accept=".mp4,.mov,.m4v,.webm,video/mp4,video/quicktime,video/x-m4v,video/webm">
-          <span class="drop-text" id="video-text"><b>동영상 1개 선택</b><br>탭하여 앨범에서 동영상을 선택하세요</span>
+          <span class="drop-text" id="video-text"><b>동영상 1개 선택</b><br>탭하여 앨범에서 동영상을 선택하세요<br><small class="drop-note">동영상은 업로드가 느리니 참고 바랍니다.</small></span>
           <video id="video-preview" muted playsinline preload="metadata" hidden></video>
         </label>
         <div class="video-meta" id="video-meta" hidden>
@@ -316,6 +320,8 @@
         </div>
         <p class="hint" id="video-hint"></p>
         <p class="err" id="err-video"></p>
+        <p class="form-alt">웹페이지를 통한 동영상 제출이 어려우신 분들은 구글 폼을 사용해주세요.
+          <a class="btn btn-clear btn-sm" href="https://docs.google.com/forms/d/e/1FAIpQLSfgjTfsk9NdtYdqcJDnuAU2k4zxhwFPTAghcWzyEklU-R0iQQ/viewform" target="_blank" rel="noopener">구글 폼 바로가기 ↗</a></p>
       </div>
     </div>
 
@@ -659,7 +665,7 @@
   function clearVideo() {
     videoFile = null; videoType = ''; videoIn.value = '';
     vPrev.hidden = true; vPrev.removeAttribute('src'); vPrev.load();
-    $('#video-text').innerHTML = '<b>동영상 1개 선택</b><br>탭하여 앨범에서 동영상을 선택하세요';
+    $('#video-text').innerHTML = '<b>동영상 1개 선택</b><br>탭하여 앨범에서 동영상을 선택하세요<br><small class="drop-note">동영상은 업로드가 느리니 참고 바랍니다.</small>';
     $('#video-text').hidden = false;
     $('#video-meta').hidden = true;
     $('#video-hint').textContent = '';
