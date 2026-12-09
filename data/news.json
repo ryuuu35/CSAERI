@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-09T19:06:23.570Z",
-  "checked": "2026-12-09T19:06:23.570Z",
+  "updated": "2026-12-09T20:32:12.851Z",
+  "checked": "2026-12-09T20:32:12.851Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -11,8 +11,8 @@
       "title": "\"부캉이 괜찮나요?\" 직접 보고 온 상어전문가에 물으니 [모닝콜]",
       "date": "2026. 10. 14.",
       "published": "2026-10-14T07:00:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EUzFYTUlCOGVETlBWeW1qMHZQektLS3pxVUdWUi01d3BpVWxzcFB0eGUxRUZtSjZKRWdDeDIxWGVKSll3Y0dpQkowZU1pcWMyYVA3MmZhejgtbk1XNEFDRWZaakd5MVFuMklkVl9HZ0tocVgtOHNuQUdn0gF6QVVfeXFMTXJfZ21qQkQyU0dza0tJX1d5ZTM0ZWNIMXo2ak5oc0lxTzVxaFJFR1JBdkpHbWtyZEJHZ2E5aVBqZWJIM2pJVWVIS2ZTeU5oLThjcXlVZnZ1a0dvMlhLRElSbHBTQTU4MmZhSVFBMXJQeGN3dXBjd21uemc?oc=5"
+      "snippet": "■ 방송 : MBC 뉴스투데이 (월~금 오전 06:00, 토 오전 07:00) ■ 진행 : 정슬기 ■ 대담자 : 김상화 강원대 수의학과 샤크랩 교수 정슬기> 흑상어 부캉이가 부산 ...",
+      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6857792_37012.html"
     },
     {
       "source": "시사프리즘",
@@ -26,13 +26,13 @@
   ],
   "items": [
     {
-      "source": "조선일보",
-      "mark": "조",
-      "title": "‘안목이’ ‘부캉이’ 이어… 어린 참돌고래 제주항에 들어왔다",
-      "date": "2026. 12. 9.",
-      "published": "2026-12-09T07:36:00.000Z",
-      "snippet": "9일 제주항 서부두에 1.5m 크기의 어린 참돌고래가 발견되어 관계 당국이 관찰 중임. 전문가들은 어미와 이탈한 개체가 방향을 잃고 유입된 것으로 판단하고 있으며, 안전 확인 후 구조 방안을 검토할 예정임. 참돌고래는 제주 해역에 정주하지 않는 종임.",
-      "url": "https://www.chosun.com/national/regional/2026/12/09/YID3LWXVBJHPPFH7GQFJQADPGI/"
+      "source": "동아일보",
+      "mark": "동",
+      "title": "‘부캉이’ 이어, 제주항엔 아기 참돌고래 찾아와",
+      "date": "2026. 12. 10.",
+      "published": "2026-12-09T19:30:00.000Z",
+      "snippet": "어린 참돌고래가 9일 제주항에 나타나 어선 닻줄에 의지해 홀로 머무르고 있는 것으로 나타났다. 제주해양경찰서 등에 따르면 이날 오후 1시 반경 어린 참돌고래 1마리가 제주항 어선부두에 들어와 머물고 있다는 신고가 접수됐다. 참돌고래는 몸길이 1.5m로, 태어난 지 1…",
+      "url": "https://www.donga.com/news/People/article/all/20261210/135173095/2"
     },
     {
       "source": "아시아경제",
