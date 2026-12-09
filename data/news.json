@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-09T09:08:48.127Z",
-  "checked": "2026-12-09T09:08:48.127Z",
+  "updated": "2026-12-09T11:45:29.015Z",
+  "checked": "2026-12-09T11:45:29.015Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -15,13 +15,13 @@
       "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6857792_37012.html"
     },
     {
-      "source": "뉴시스",
-      "mark": "뉴",
-      "title": "닷새째 부산 수로 맴도는 상어 '부캉이'…이유는?",
-      "date": "2026. 9. 22.",
-      "published": "2026-09-22T07:00:00.000Z",
-      "snippet": "[서울=뉴시스]우은식 기자, 김선우 인턴기자 = 지난 18일 부산 북항 친수공원에서 상어가 발견된 가운데 앞으로도 남쪽 해역에서 서식하던 상어들의 북상이 이어질 수 있다는 전문가 분석이 나왔다.부산시 등에 따르면 북항 친수공원에 출몰한 상어는 무태상어로 추정된다. 무태상어는 태평양과 대서양, 인도양에 주로 서식하며 공격 위험성이 있는 어종으로 분류된다.김상..",
-      "url": "https://www.newsis.com/view/NISX20260922_0003800202"
+      "source": "시사프리즘",
+      "mark": "시",
+      "title": "바다로 나갔다 돌아온 ‘부캉이’…흑상어는 왜 북항으로 돌아오나",
+      "date": "2026. 10. 22.",
+      "published": "2026-10-22T07:00:00.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YMVU2WTJoSXlmZDM0dDBFNXFpMTV1MnNEZkNHN210WmhWVUR0LUsySUw5dFRweHVnS2JKaUVGdHk3empDOVloZHRuUkJhVHhFa1BBaklKRkxEeWROSEZBNUJDekNTREZC?oc=5"
     }
   ],
   "items": [
@@ -35,13 +35,13 @@
       "url": "https://www.chosun.com/national/regional/2026/12/09/YID3LWXVBJHPPFH7GQFJQADPGI/"
     },
     {
-      "source": "뉴스1",
-      "mark": "뉴",
-      "title": "'부캉이' 이어 '돌캉이?'…제주 항구 내 새끼 참돌고래 출현",
+      "source": "아시아경제",
+      "mark": "아",
+      "title": "북항에 나타난 '부캉이'… 부산항만공사, '대한민국 동물복지대상' 해수부 장관상",
       "date": "2026. 12. 9.",
-      "published": "2026-12-09T06:33:26.000Z",
-      "snippet": "",
-      "url": "https://www.news1.kr/local/jeju/6381369"
+      "published": "2026-12-09T08:02:58.000Z",
+      "snippet": "부산항만공사(BPA)가 북항 경관수로 수질 개선과 야생 해양생물 보호 성과를 인정받아 '2026 제8회 대한민국 동물복.",
+      "url": "https://view.asiae.co.kr/article/2026120917025761871"
     }
   ]
 }
