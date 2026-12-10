@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-10T02:58:52.748Z",
-  "checked": "2026-12-10T02:58:52.748Z",
+  "updated": "2026-12-10T04:54:14.385Z",
+  "checked": "2026-12-10T04:54:14.385Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.donga.com/news/People/article/all/20261210/135173095/2"
     },
     {
-      "source": "쿠키뉴스",
-      "mark": "쿠",
-      "title": "‘부캉이’ 떠난 부산 북항 경관수로, 동물복지대상 해수부 장관상",
-      "date": "2026. 12. 10.",
-      "published": "2026-12-09T15:15:47.000Z",
-      "snippet": "",
-      "url": "https://www.kukinews.com/article/view/kuk202612100001"
+      "source": "아시아경제",
+      "mark": "아",
+      "title": "북항에 나타난 '부캉이'… 부산항만공사, '대한민국 동물복지대상' 해수부 장관상",
+      "date": "2026. 12. 9.",
+      "published": "2026-12-09T08:02:58.000Z",
+      "snippet": "부산항만공사(BPA)가 북항 경관수로 수질 개선과 야생 해양생물 보호 성과를 인정받아 '2026 제8회 대한민국 동물복.",
+      "url": "https://view.asiae.co.kr/article/2026120917025761871"
     }
   ]
 }
