@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-10T19:30:28.902Z",
-  "checked": "2026-12-10T19:30:28.902Z",
+  "updated": "2026-12-11T01:42:24.963Z",
+  "checked": "2026-12-11T01:42:24.963Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,15 +26,6 @@
   ],
   "items": [
     {
-      "source": "KBS 뉴스",
-      "mark": "K",
-      "title": "‘부캉이’에 이어 제주항에도?…어린 참돌고래 발견",
-      "date": "2026. 12. 9.",
-      "published": "2026-12-09T10:05:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GZkVHcXBqbmJZT1piT1ZwcHNLWjYzdFVSWW1zb0ZqZkhJZ3ZIamh2MVljQl84VUVJbGVhc1AzLWNPdHdNNkFFRUxCY1o5RGZWejBEcG1xdlF2WFk1TkpuYUdsNGE5dw?oc=5"
-    },
-    {
       "source": "동아일보",
       "mark": "동",
       "title": "‘부캉이’ 이어, 제주항엔 아기 참돌고래 찾아와",
@@ -42,6 +33,15 @@
       "published": "2026-12-09T19:30:00.000Z",
       "snippet": "어린 참돌고래가 9일 제주항에 나타나 어선 닻줄에 의지해 홀로 머무르고 있는 것으로 나타났다. 제주해양경찰서 등에 따르면 이날 오후 1시 반경 어린 참돌고래 1마리가 제주항 어선부두에 들어와 머물고 있다는 신고가 접수됐다. 참돌고래는 몸길이 1.5m로, 태어난 지 1…",
       "url": "https://www.donga.com/news/People/article/all/20261210/135173095/2"
+    },
+    {
+      "source": "SBS 뉴스",
+      "mark": "S",
+      "title": "홀로 닻줄 의지해 '빙빙'…'부캉이' 후발 주자 등장?",
+      "date": "2026. 12. 10.",
+      "published": "2026-12-09T22:06:20.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LbHRrTUVQaHVVUi1HdkhDRE5ldnVEQVZRaVZEMUEzbHRSRDRneUJ5Z2RHdHJNUXdRTVdmYlVqMFB5ZTdiQkZwNDFmWG1OR0g3VEViTzJ1aDVybFNaRk9uNkJZUldHa2VXcnfSAWZBVV95cUxQMUVSLVRiNm14YmJSbmc0S1ZjbGZhS3dSQ1VTRVhmbU9mR1NSYU1teWdWVlNtdTV4RUxaQkNDWnlWU0NoMEIzSkZpRk1HWmhQU1Fqa2dzcGE2MEFPOXZZZHhBMlJvMlE?oc=5"
     }
   ]
 }
