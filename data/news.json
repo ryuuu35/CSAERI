@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-11T01:42:24.963Z",
-  "checked": "2026-12-11T01:42:24.963Z",
+  "updated": "2026-12-11T03:43:50.851Z",
+  "checked": "2026-12-11T03:43:50.851Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "동아일보",
-      "mark": "동",
-      "title": "‘부캉이’ 이어, 제주항엔 아기 참돌고래 찾아와",
-      "date": "2026. 12. 10.",
-      "published": "2026-12-09T19:30:00.000Z",
-      "snippet": "어린 참돌고래가 9일 제주항에 나타나 어선 닻줄에 의지해 홀로 머무르고 있는 것으로 나타났다. 제주해양경찰서 등에 따르면 이날 오후 1시 반경 어린 참돌고래 1마리가 제주항 어선부두에 들어와 머물고 있다는 신고가 접수됐다. 참돌고래는 몸길이 1.5m로, 태어난 지 1…",
-      "url": "https://www.donga.com/news/People/article/all/20261210/135173095/2"
+      "source": "경향신문",
+      "mark": "경",
+      "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
+      "date": "2026. 11. 28.",
+      "published": "2026-11-28T08:00:00.000Z",
+      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어 '부캉이'의 인공수로 재진입을 막기 위해 설치해 놓은 차단막이 다음달 1일 철거된다. 28일 연합뉴스에 따르면 부산항만공사 등 관계 기관은 오는 1일 친수공원 인공수로 내에 설치된 차단막을 모두 걷어낼 예정이다. 관계기관은 지난달 21일 부캉이를 부산항 1부두 방면으로 유도한 뒤 인공수로에 다시 진입하지 못하도록 여러 겹의 차단막을 설치했다.",
+      "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "SBS 뉴스",
-      "mark": "S",
-      "title": "홀로 닻줄 의지해 '빙빙'…'부캉이' 후발 주자 등장?",
-      "date": "2026. 12. 10.",
-      "published": "2026-12-09T22:06:20.000Z",
+      "source": "KBS 뉴스",
+      "mark": "K",
+      "title": "‘부캉이’에 이어 제주항에도?…어린 참돌고래 발견",
+      "date": "2026. 12. 9.",
+      "published": "2026-12-09T10:05:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LbHRrTUVQaHVVUi1HdkhDRE5ldnVEQVZRaVZEMUEzbHRSRDRneUJ5Z2RHdHJNUXdRTVdmYlVqMFB5ZTdiQkZwNDFmWG1OR0g3VEViTzJ1aDVybFNaRk9uNkJZUldHa2VXcnfSAWZBVV95cUxQMUVSLVRiNm14YmJSbmc0S1ZjbGZhS3dSQ1VTRVhmbU9mR1NSYU1teWdWVlNtdTV4RUxaQkNDWnlWU0NoMEIzSkZpRk1HWmhQU1Fqa2dzcGE2MEFPOXZZZHhBMlJvMlE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0weFBuNWlIb281T3BBbVBYR0Q1MTYyRWEtUnZ1X0xYcUxyRS1wWjV6NVR4Qi0tU2tBLUt3aHhvQ0hLWEUwb2RubTFnZVZJZnFLLXpWeFotQktGRTg?oc=5"
     }
   ]
 }
