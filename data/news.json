@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-12T03:32:24.823Z",
-  "checked": "2026-12-12T03:32:24.823Z",
+  "updated": "2026-12-12T09:28:14.019Z",
+  "checked": "2026-12-12T09:28:14.019Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -41,7 +41,7 @@
       "date": "2026. 12. 9.",
       "published": "2026-12-09T10:05:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GZkVHcXBqbmJZT1piT1ZwcHNLWjYzdFVSWW1zb0ZqZkhJZ3ZIamh2MVljQl84VUVJbGVhc1AzLWNPdHdNNkFFRUxCY1o5RGZWejBEcG1xdlF2WFk1TkpuYUdsNGE5dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0weFBuNWlIb281T3BBbVBYR0Q1MTYyRWEtUnZ1X0xYcUxyRS1wWjV6NVR4Qi0tU2tBLUt3aHhvQ0hLWEUwb2RubTFnZVZJZnFLLXpWeFotQktGRTg?oc=5"
     }
   ]
 }
