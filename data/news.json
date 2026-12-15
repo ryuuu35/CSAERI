@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-15T00:16:07.495Z",
-  "checked": "2026-12-15T00:16:07.495Z",
+  "updated": "2026-12-15T02:49:47.962Z",
+  "checked": "2026-12-15T02:49:47.962Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "한국일보",
-      "mark": "한",
-      "title": "상어 부캉이의 충격, 2027년 미술관의 '솔로프러너'를 예고하다[Deep&wide]",
-      "date": "2026. 12. 14.",
-      "published": "2026-12-13T19:30:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Qamc1dkdPcjJwdzMyWVd0NnUxMjdic21MbzNGajBGZHdjanc4YXdCNE1qTU1pNTVmMUN2ejJpQVNaU3R0WnAxVFdfdl9PeXZ4QVNoc3NIT1RzT1g0cUhGTFVOWmZyb0l4djl1N0VB0gFzQVVfeXFMTVRINHgwWFRITEk1bnAza0laNENrVVdPaXM1dU5xT25hRzNFN3hNSG9qUDRwWXRveG1PeXJzSkFiY0N3UlBnUlMwMWVyb3lZLUNQSHUwd2xFdXB1d3JqTEVidTdrQ3FBb0YxdFN3UUFaenduOA?oc=5"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "북항친수공원 부캉이 떠나자 방문객 뚝…예전 수준으로",
+      "date": "2026. 11. 26.",
+      "published": "2026-11-26T08:00:00.000Z",
+      "snippet": "(부산=연합뉴스) 손형주 기자 = 국민상어 '부캉이'가 떠나자 부산 북항친수공원의 모습도 예전으로 돌아갔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261126061900051"
     }
   ]
 }
