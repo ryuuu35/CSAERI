@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-16T22:39:49.179Z",
-  "checked": "2026-12-16T22:39:49.179Z",
+  "updated": "2026-12-16T23:38:16.672Z",
+  "checked": "2026-12-16T23:38:16.672Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
+      "source": "MBC 뉴스",
+      "mark": "M",
+      "title": "제2의 부캉이?‥제주항 머무는 새끼 참돌고래",
+      "date": "2026. 12. 17.",
+      "published": "2026-12-16T22:41:01.000Z",
+      "snippet": "제주항에 홀로 나타난 새끼 참돌고래가, 일주일 넘게 항구 안에 머물고 있습니다. 얼마 전, 부산 북항에 머물렀던 '북항이'가 떠오르는데요. 전문가들은 새끼가 어미를 잃고 항구에 들...",
+      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001207_37012.html"
+    },
+    {
       "source": "경향신문",
       "mark": "경",
       "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
       "date": "2026. 11. 28.",
       "published": "2026-11-28T08:00:00.000Z",
-      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어 '부캉이'의 인공수로 재진입을 막기 위해 설치해 놓은 차단막이 다음달 1일 철거된다. 28일 연합뉴스에 따르면 부산항만공사 등 관계 기관은 오는 1일 친수공원 인공수로 내에 설치된 차단막을 모두 걷어낼 예정이다. 관계기관은 지난달 21일 부캉이를 부산항 1부두 방면으로 유도한 뒤 인공수로에 다시 진입하지 못하도록 여러 겹의 차단막을 설치했다.",
-      "url": "https://www.khan.co.kr/article/202611281006001"
-    },
-    {
-      "source": "아시아경제",
-      "mark": "아",
-      "title": "늑구도 부캉이도 안 왔다…2026 동물 연기대상 [연말특집]",
-      "date": "2026. 12. 16.",
-      "published": "2026-12-16T02:12:48.000Z",
-      "snippet": "디지털이 강한 경제미디어",
-      "url": "https://www.asiae.co.kr/visual-news/article/2026121608235414551"
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BTERnVm00WUYyLURCQzZodGtxdjgwa1hNVFVvaWlVTU9zT05PVUhISEJYMGtoNWljTmZPTkJkX1F3bHZYcTc5TXpoN2FoV0Q2d1lGWjdZdm9hUdIBX0FVX3lxTE5PME1zOEx3VFF1S1Z3NXQxMG4welR4ZmtFVWxtNktra2FWYUcxdzBocWh5YjFiQlZfdmZyZHhPVUZZNHZYYjZmMTZmSFI1SWNzWmxoTGNSTlNXdDdvWXdj?oc=5"
     }
   ]
 }
