@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-18T03:49:47.489Z",
-  "checked": "2026-12-18T03:49:47.489Z",
+  "updated": "2026-12-18T08:57:33.360Z",
+  "checked": "2026-12-18T08:57:33.360Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "천지일보",
-      "mark": "천",
-      "title": "[2026 힐링뉴스] 팍팍한 세상에 위로 건넨 동물들 … 늑구부터 부캉이ㆍ펀치까지",
-      "date": "2026. 12. 18.",
-      "published": "2026-12-18T00:27:34.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16UHYtdktQVHZCbWM5MnFvbWJ2ZTNHbG1xWUJNSG8zYW1iRjY5N0dMd1B5Z3pRN2hOU01lQkNFLTgyTzU5aXFBZ1dGV1N1UGFmZm5XajJoUmhPd21tZ2lfZGRWVXNKWUEyTlE?oc=5"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "북항친수공원 부캉이 떠나자 방문객 뚝…예전 수준으로",
+      "date": "2026. 11. 26.",
+      "published": "2026-11-26T08:00:00.000Z",
+      "snippet": "(부산=연합뉴스) 손형주 기자 = 국민상어 '부캉이'가 떠나자 부산 북항친수공원의 모습도 예전으로 돌아갔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261126061900051"
     }
   ]
 }
