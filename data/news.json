@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-18T13:56:32.608Z",
-  "checked": "2026-12-18T13:56:32.608Z",
+  "updated": "2026-12-18T14:51:00.521Z",
+  "checked": "2026-12-18T14:51:00.521Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.khan.co.kr/article/202611281006001"
     },
     {
-      "source": "MBC 뉴스",
-      "mark": "M",
-      "title": "제2의 부캉이?‥제주항 머무는 새끼 참돌고래",
-      "date": "2026. 12. 17.",
-      "published": "2026-12-16T22:41:01.000Z",
-      "snippet": "제주항에 홀로 나타난 새끼 참돌고래가, 일주일 넘게 항구 안에 머물고 있습니다. 얼마 전, 부산 북항에 머물렀던 '북항이'가 떠오르는데요. 전문가들은 새끼가 어미를 잃고 항구에 들...",
-      "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001207_37012.html"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "북항친수공원 부캉이 떠나자 방문객 뚝…예전 수준으로",
+      "date": "2026. 11. 26.",
+      "published": "2026-11-26T08:00:00.000Z",
+      "snippet": "(부산=연합뉴스) 손형주 기자 = 국민상어 '부캉이'가 떠나자 부산 북항친수공원의 모습도 예전으로 돌아갔다.",
+      "url": "https://www.yna.co.kr/view/AKR20261126061900051"
     }
   ]
 }
