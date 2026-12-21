@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-20T22:49:08.156Z",
-  "checked": "2026-12-20T22:49:08.156Z",
+  "updated": "2026-12-21T02:56:14.537Z",
+  "checked": "2026-12-21T02:56:14.537Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,6 +26,15 @@
   ],
   "items": [
     {
+      "source": "부산일보",
+      "mark": "부",
+      "title": "`부캉이 이모티콘` 시민 5만 명에 선착순 무료로",
+      "date": "2026. 12. 21.",
+      "published": "2026-12-21T01:41:04.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCdkl3cHp2blpnWHZEeThlUFlTOGpPWnVlSTZ0QzlhcnZ1UWt6cFRwUWktcThXNmlhMWFBMzFYdU9wYTkwMWl3ZWdWNEVMbF96YmNjTUt6NDBlZTIwazVldXlzU1RkNXMyZHVycXBzU0d4alhBdDJF?oc=5"
+    },
+    {
       "source": "뉴스핌",
       "mark": "뉴",
       "title": "부산시, 부캉이 홍보대사 이모티콘 16종 배포…크리스마스·새해 인사",
@@ -33,15 +42,6 @@
       "published": "2026-12-20T22:46:00.000Z",
       "snippet": "[부산=뉴스핌] 남동현 기자 = 부산 북항에서 온 상어 부캉이가 이번엔 크리스마스와 새해 인사를 건넨다.부산시는 오는 23일 명예 홍보대사 부캉이 카카오톡 이모티콘 16종을 선착순 5만 명에게 무료로 제공한다고 21일 밝혔다.부캉이랑 올해도 따숩데이! 카카오톡 이모티콘",
       "url": "https://www.newspim.com/news/view/20261221000016"
-    },
-    {
-      "source": "부산일보",
-      "mark": "부",
-      "title": "부캉이 떠난 북항 ‘푸드트럭’ 제동",
-      "date": "2026. 12. 20.",
-      "published": "2026-12-20T09:09:09.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByS2VfVFlkRjdQWEQ3TmF4UF9LWTFiSjNxc3d5VHdyWE9raGthdXpNWnZLcGg5T19sWWFzQmFPblZrdDd6TUxZSUxNZzV3ZHItX1hFdWRiZnNMNGh0aW1xMnRVTXpEUlFnb0x4WUk1TlVmMnZnd2o0bw?oc=5"
     }
   ]
 }
