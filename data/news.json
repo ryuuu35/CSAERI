@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-21T07:25:33.129Z",
-  "checked": "2026-12-21T07:25:33.129Z",
+  "updated": "2026-12-21T09:01:58.149Z",
+  "checked": "2026-12-21T09:01:58.149Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
+      "source": "뉴스토마토",
+      "mark": "뉴",
+      "title": "'부캉이' 이모티콘도 인기…부산시 5만명에게 무료 배포",
+      "date": "2026. 12. 21.",
+      "published": "2026-12-21T01:43:57.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xczJ3UjlzcERrTnlXeDRtOERVRWFsYkNRRGFiVl9sY19TY1c4UTR4dzBIZThzOGZ2V3N0STRZMDhqSnZnRnZqUmVGSlNMalZTdm42aXU0ZlBwQkVnTlZfTw?oc=5"
+    },
+    {
       "source": "부산일보",
       "mark": "부",
       "title": "`부캉이 이모티콘` 시민 5만 명에 선착순 무료로",
       "date": "2026. 12. 21.",
       "published": "2026-12-21T01:41:04.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCdkl3cHp2blpnWHZEeThlUFlTOGpPWnVlSTZ0QzlhcnZ1UWt6cFRwUWktcThXNmlhMWFBMzFYdU9wYTkwMWl3ZWdWNEVMbF96YmNjTUt6NDBlZTIwazVldXlzU1RkNXMyZHVycXBzU0d4alhBdDJF?oc=5"
-    },
-    {
-      "source": "아시아투데이",
-      "mark": "아",
-      "title": "부캉이 열풍 내년에도 ‘쭈욱’…부산시, 연말연시 이모티콘 무료 배포",
-      "date": "2026. 12. 21.",
-      "published": "2026-12-21T01:00:42.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14LXVjWk9xWFlSNU9vblItNTlSeWpmNXlkX0FJcE1RSE1pZEJlQ1FpdE5oRG5FdlBYakNKOUpqcEtVX3BwQ0tNaWUyMzJZbW9lTXRQUnlTNjlBQTNBMlZpOGxXamV0UVRXWFRiOXNR?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqLVZOX1VfbVZYd1oxYU1KLVNCaDlGUFpybW1nd0piaUh5Z2pyVGI4eUJ6OTh1WU5SV244TlJMWnJKbnFjNzdUSld3RFFJVjZlZThET1AzV3lqTDRzQXdwbzNlbzIydzFMbDJrdXFvbjhMRDRhY0xrUA?oc=5"
     }
   ]
 }
