@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-22T01:01:57.339Z",
-  "checked": "2026-12-22T01:01:57.339Z",
+  "updated": "2026-12-22T02:05:10.284Z",
+  "checked": "2026-12-22T02:05:10.284Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "뉴시스",
-      "mark": "뉴",
-      "title": "부산시, 상어 '부캉이' 이모티콘 16종 쏜다…선착순 5만명",
-      "date": "2026. 12. 21.",
-      "published": "2026-12-21T00:08:17.000Z",
-      "snippet": "[부산=뉴시스] 이아름 기자 = 부산시는 명예 홍보대사 '부캉이' 카카오톡(카톡) 이모티콘 '부캉이랑 올해도 따숩데이!' 16종을 선착순 5만명에게 무료로 배포한다고 21일 밝혔다.이모티콘은 23일 오후 2시부터 카카오톡 '부산광역시' 공식 채널을 새로 추가한 이용자에게 지급된다. 사용기간은 30일이다.선착순 배포를 받지 못한 시민은 부산시 홈페이지 내 디..",
-      "url": "https://www.newsis.com/view/NISX20261221_0003916910"
+      "source": "캠페인 인사이트",
+      "mark": "캠",
+      "title": "“18분 만에 털렸데이”···부산시 ‘부캉이’ 연말 임티 16종 2차 배포",
+      "date": "2026. 12. 22.",
+      "published": "2026-12-22T01:07:27.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ES1dMOWQ0TXZHUExwSWlaeHU4SURjY05MN1JMWVlRMkpPNkNaeE05YnBQdE5SbUdyYy1oYnlLSGtsdWlPU0FpVFduWGk0TWNOVkFTdGJuTElyRjRuUkVvNVptbVBEMENqUE5DRlAyQUVGT2NS?oc=5"
     },
     {
-      "source": "파이낸셜뉴스",
-      "mark": "파",
-      "title": "연말연시 인사도 '부캉이'와 함께...부산시, 카톡 이모티콘 무료 배포",
-      "date": "2026. 12. 21.",
-      "published": "2026-12-21T00:49:35.000Z",
+      "source": "부산일보",
+      "mark": "부",
+      "title": "부캉이 떠난 북항 ‘푸드트럭’ 제동",
+      "date": "2026. 12. 20.",
+      "published": "2026-12-20T09:09:09.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJUmRjcF9MM1g0N3lNdjFTbGxLZ19ycXMzUGhRWllQeTRyaW9IZWVkcG5IS284bTM0YzdLUUNvb3pYVVdfcG9oMWpCaXZCNTVwQWRrZVd5aW5FQQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WEh6Um9hRmc1cmp0T1FkajFfSmlza0NVaVlSakJUYjBJSjF5Z3JlcmlJNHFTZUxwQ2Z5YnFPR09adllOZXZPOW9WQzlwblB1MzRtOU9DaFhpNFQyU3JtZXZVVUhYVjJISENZSXRvdGgtZw?oc=5"
     }
   ]
 }
