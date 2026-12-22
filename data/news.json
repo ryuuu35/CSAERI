@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-22T02:05:10.284Z",
-  "checked": "2026-12-22T02:05:10.284Z",
+  "updated": "2026-12-22T05:53:11.734Z",
+  "checked": "2026-12-22T05:53:11.734Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,6 +26,15 @@
   ],
   "items": [
     {
+      "source": "KBS 뉴스",
+      "mark": "K",
+      "title": "상어 ‘부캉이’ 이모티콘 5만 명에 무료 배포",
+      "date": "2026. 12. 22.",
+      "published": "2026-12-21T23:29:00.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CU1lMeDZUX0dCUWdyRzMyNXpvNW1mdFRaejlPdEhDUHRDbDRrSkZyUFppdU5JQmlzbEkzMndmZmw5UHNESEZTNlQybHFkaHZYaDRqalhScHBGSWxUeVpzSmtfMkkyQQ?oc=5"
+    },
+    {
       "source": "캠페인 인사이트",
       "mark": "캠",
       "title": "“18분 만에 털렸데이”···부산시 ‘부캉이’ 연말 임티 16종 2차 배포",
@@ -33,15 +42,6 @@
       "published": "2026-12-22T01:07:27.000Z",
       "snippet": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ES1dMOWQ0TXZHUExwSWlaeHU4SURjY05MN1JMWVlRMkpPNkNaeE05YnBQdE5SbUdyYy1oYnlLSGtsdWlPU0FpVFduWGk0TWNOVkFTdGJuTElyRjRuUkVvNVptbVBEMENqUE5DRlAyQUVGT2NS?oc=5"
-    },
-    {
-      "source": "부산일보",
-      "mark": "부",
-      "title": "부캉이 떠난 북항 ‘푸드트럭’ 제동",
-      "date": "2026. 12. 20.",
-      "published": "2026-12-20T09:09:09.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WEh6Um9hRmc1cmp0T1FkajFfSmlza0NVaVlSakJUYjBJSjF5Z3JlcmlJNHFTZUxwQ2Z5YnFPR09adllOZXZPOW9WQzlwblB1MzRtOU9DaFhpNFQyU3JtZXZVVUhYVjJISENZSXRvdGgtZw?oc=5"
     }
   ]
 }
