@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-23T02:05:34.449Z",
-  "checked": "2026-12-23T02:05:34.449Z",
+  "updated": "2026-12-23T03:54:04.908Z",
+  "checked": "2026-12-23T03:54:04.908Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "부산일보",
-      "mark": "부",
-      "title": "부캉이 떠난 북항 ‘푸드트럭’ 제동",
-      "date": "2026. 12. 20.",
-      "published": "2026-12-20T09:09:09.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WEh6Um9hRmc1cmp0T1FkajFfSmlza0NVaVlSakJUYjBJSjF5Z3JlcmlJNHFTZUxwQ2Z5YnFPR09adllOZXZPOW9WQzlwblB1MzRtOU9DaFhpNFQyU3JtZXZVVUhYVjJISENZSXRvdGgtZw?oc=5"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "부산시, '부캉이' 이모티콘 5만명에게 무료 배포",
+      "date": "2026. 12. 21.",
+      "published": "2026-12-20T23:02:41.000Z",
+      "snippet": "(부산=연합뉴스) 민영규 기자 = 부산시는 오는 23일 명예 홍보대사 '부캉이'의 카카오톡 이모티콘 '부캉이랑 올해도 따숩데이!' 16종을 선착...",
+      "url": "https://www.yna.co.kr/view/AKR20261221013800051"
     },
     {
-      "source": "KBS 뉴스",
-      "mark": "K",
-      "title": "상어 ‘부캉이’ 이모티콘 5만 명에 무료 배포",
-      "date": "2026. 12. 22.",
-      "published": "2026-12-21T23:29:00.000Z",
+      "source": "부산일보",
+      "mark": "부",
+      "title": "\"이곳이 준비된 복합 돔 부지\" 부산시, 문체부 실사단 맞아",
+      "date": "2026. 12. 23.",
+      "published": "2026-12-23T02:05:56.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbUxMRjMteXJCWktkTWNrUmkxdUNGbjlBUGN3YVdpVXpSbVFBcW8ySFJaUU15OWN2RzY5M1JXSkhCT0pSdGxHSVBFa1MtWVRMR1B1Ui1Nam5pdDQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5KYlBEcEVueTNqMG80aWZDdVN0c2tlUEdnTi1mNUZLV2ZRS25mX0RtMHYzTmlLM1lHeHpsNUVlRlJOcThPNVd1MDdqMnRMT1JtNWZEVkpoS1JmTXhpY05oN3NOUHBkcEFmQW55M0JPVTZKZlJjdVZYRQ?oc=5"
     }
   ]
 }
