@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-24T07:21:36.399Z",
-  "checked": "2026-12-24T07:21:36.399Z",
+  "updated": "2026-12-24T15:39:31.324Z",
+  "checked": "2026-12-24T15:39:31.324Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Wmx5cHNadWVVcVhaNlI1dnJaemk4ZjJDTE94UGpOdzNDZGFKWHVuMVN0bF8xcGFnbU9jNFdqdF9BVVdoblEyRm1jSjRqdlVWMlozZ1Z2ZUwyWmEtcFU2TVBlbkxiUjdjVklz?oc=5"
     },
     {
-      "source": "중앙일보",
-      "mark": "중",
-      "title": "왕홍 사진 찍고 부캉이 보러갔다…2026 여행판 흔든 7장면",
-      "date": "2026. 12. 24.",
-      "published": "2026-12-23T20:00:02.000Z",
-      "snippet": "2026년도 저물어 간다. 올해 여행레저 부문은 부침이 심했다. 여행레저만큼 외부 변수에 취약한 시장이 드문데, 올해는 더욱 두드러졌다. 유럽과 중동에서 발발한 전쟁은 아직도 진행 중이며, 하반기 들어 주가가 곤두박질쳐 여행 경기가 움츠러들었다. 한국은 1년 내내 고환율에 시달렸다. 덕분에 외국인의 방한 시장은 상승 가도를 질주했고, 코로나 사태 이후 회복세가 뚜렷했던 한국인의 해외여행이 잠시 숨을 골랐다. 올해 여행레저 부문에 가장 영향을 미친 외부 변수는 사실 인공지능(AI)다.",
-      "url": "https://www.joongang.co.kr/article/25490432"
+      "source": "KBS 뉴스",
+      "mark": "K",
+      "title": "상어 ‘부캉이’ 이모티콘 5만 명에 무료 배포",
+      "date": "2026. 12. 22.",
+      "published": "2026-12-21T23:29:00.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CU1lMeDZUX0dCUWdyRzMyNXpvNW1mdFRaejlPdEhDUHRDbDRrSkZyUFppdU5JQmlzbEkzMndmZmw5UHNESEZTNlQybHFkaHZYaDRqalhScHBGSWxUeVpzSmtfMkkyQQ?oc=5"
     }
   ]
 }
