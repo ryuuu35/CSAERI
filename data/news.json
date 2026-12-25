@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-25T02:29:14.533Z",
-  "checked": "2026-12-25T02:29:14.533Z",
+  "updated": "2026-12-25T10:19:20.134Z",
+  "checked": "2026-12-25T10:19:20.134Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.yna.co.kr/view/AKR20261221013800051"
     },
     {
-      "source": "시정일보",
-      "mark": "시",
-      "title": "부산시 홍보대사 '부캉이' 이모티콘 무료로 쏜다",
-      "date": "2026. 12. 24.",
-      "published": "2026-12-24T03:49:00.000Z",
+      "source": "KBS 뉴스",
+      "mark": "K",
+      "title": "상어 ‘부캉이’ 이모티콘 5만 명에 무료 배포",
+      "date": "2026. 12. 22.",
+      "published": "2026-12-22T01:15:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Wmx5cHNadWVVcVhaNlI1dnJaemk4ZjJDTE94UGpOdzNDZGFKWHVuMVN0bF8xcGFnbU9jNFdqdF9BVVdoblEyRm1jSjRqdlVWMlozZ1Z2ZUwyWmEtcFU2TVBlbkxiUjdjVklz?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uY3J1eHdNZHBhazVoV2NrNjBOZDJoci11M3BNcDFYTUdJMmhWVmgwVFRUaHotVUd0NVJtalVoa3dqVHl5VUNMbUJlT3ZCS19iWVpicWZKUTRDblE?oc=5"
     }
   ]
 }
