@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-25T10:19:20.134Z",
-  "checked": "2026-12-25T10:19:20.134Z",
+  "updated": "2026-12-25T17:40:54.614Z",
+  "checked": "2026-12-25T17:40:54.614Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,6 +26,15 @@
   ],
   "items": [
     {
+      "source": "경향신문",
+      "mark": "경",
+      "title": "‘부캉이’ 재진입 차단시설 12월1일 철거…“따뜻한 남쪽 바다서 잘 지내니”",
+      "date": "2026. 11. 28.",
+      "published": "2026-11-28T08:00:00.000Z",
+      "snippet": "부산 북항 친수공원에서 한 달 넘게 머무르다 떠난 흑상어 '부캉이'의 인공수로 재진입을 막기 위해 설치해 놓은 차단막이 다음달 1일 철거된다. 28일 연합뉴스에 따르면 부산항만공사 등 관계 기관은 오는 1일 친수공원 인공수로 내에 설치된 차단막을 모두 걷어낼 예정이다. 관계기관은 지난달 21일 부캉이를 부산항 1부두 방면으로 유도한 뒤 인공수로에 다시 진입하지 못하도록 여러 겹의 차단막을 설치했다.",
+      "url": "https://www.khan.co.kr/article/202611281006001"
+    },
+    {
       "source": "연합뉴스",
       "mark": "연",
       "title": "부산시, '부캉이' 이모티콘 5만명에게 무료 배포",
@@ -33,15 +42,6 @@
       "published": "2026-12-20T23:02:41.000Z",
       "snippet": "(부산=연합뉴스) 민영규 기자 = 부산시는 오는 23일 명예 홍보대사 '부캉이'의 카카오톡 이모티콘 '부캉이랑 올해도 따숩데이!' 16종을 선착...",
       "url": "https://www.yna.co.kr/view/AKR20261221013800051"
-    },
-    {
-      "source": "KBS 뉴스",
-      "mark": "K",
-      "title": "상어 ‘부캉이’ 이모티콘 5만 명에 무료 배포",
-      "date": "2026. 12. 22.",
-      "published": "2026-12-22T01:15:00.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uY3J1eHdNZHBhazVoV2NrNjBOZDJoci11M3BNcDFYTUdJMmhWVmgwVFRUaHotVUd0NVJtalVoa3dqVHl5VUNMbUJlT3ZCS19iWVpicWZKUTRDblE?oc=5"
     }
   ]
 }
