@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-28T06:08:20.836Z",
-  "checked": "2026-12-28T06:08:20.836Z",
+  "updated": "2026-12-28T17:41:02.909Z",
+  "checked": "2026-12-28T17:41:02.909Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "아시아투데이",
-      "mark": "아",
-      "title": "LG유플러스 분석 보니…올해 부산서 ‘부캉이’ 나타난 초량3동 방문자 ↑",
-      "date": "2026. 12. 28.",
-      "published": "2026-12-28T00:34:38.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WE0wZW4zOU10RlF3bVEzUE1veHh6MmpKR2ZETkRNNmVlTXNTVFBRM19GOHdLcG83OTBzeFMtbU1BZ2hJUGxhaFA0bGFZb0VROWZvQ0JQdmw4anUzWTg3UXM5UGdJZjJsOU9iNUtR?oc=5"
-    },
-    {
       "source": "부산일보",
       "mark": "부",
-      "title": "‘부산병’ 확산에 ‘부캉이’ 효과까지…부산 관광 인기, 통신 데이터로 확인",
+      "title": "올해 부산 방문객 껑충… `부캉이` 뜬 초량 3동 증가 1위",
       "date": "2026. 12. 28.",
-      "published": "2026-12-28T00:23:50.000Z",
+      "published": "2026-12-28T09:22:05.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EZ2ZudEFlV29IVGtqMFVfRkZUdGc0WUdqLVQtSlY1MmFhWVBTZzEyaHRkVV9vWWZHbVlaUHBjZnlnNnFhdUcycEk1Y2J1TE9wOTFWekhJY0tYakpSLVlUOGpEV0UzU3N3MWJVeXZQRElLbTIx?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR2FObWxONF92WmowN1J6ZDZkMVpLTHFxM3hYd2ZVS1FZSG9ZY1hyRVNFVHE2ZWU0NWszUktnM285M1lIUlk4ZXVZTGlXWFhMWDc2OVd3MnJweXA4MFNGRVl3TDZfRm5rSTQtLUZfNzdWRVlZ?oc=5"
+    },
+    {
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "부산연구원, '부캉이 열풍' 등 부산 10대 핫이슈 선정",
+      "date": "2026. 12. 28.",
+      "published": "2026-12-28T06:48:13.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aaDAyZjFSb2VHbkdtdXBxQkVIdWl1M1dzMUUxUHNxWmp4MlNPUEFFdENpeW9GQ1dGaXE4cUpRc3c1WEROM05jWmJIZ2lNa2VpVzZZTldZMTJBaFXSAWBBVV95cUxQTGNmZkJCZjBNZVZJVXJuZzlhWFJUMFBhYlZzb083dngwLUlTLUZPT1ZyTF81UTRrYkoxOHRzRFJ4bHd0SkxNN2RKNFZlbFNlUTZVdkNieERDSDBqLWdlbHE?oc=5"
     }
   ]
 }
