@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-27T23:45:09.656Z",
-  "checked": "2026-12-27T23:45:09.656Z",
+  "updated": "2026-12-28T06:08:20.836Z",
+  "checked": "2026-12-28T06:08:20.836Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "아주경제",
+      "source": "아시아투데이",
       "mark": "아",
-      "title": "[2026 관광 결산] 단종 만나러 영월로, 부캉이 보러 부산으로…외국인 2000만 시대 열었다",
+      "title": "LG유플러스 분석 보니…올해 부산서 ‘부캉이’ 나타난 초량3동 방문자 ↑",
       "date": "2026. 12. 28.",
-      "published": "2026-12-27T15:00:00.000Z",
-      "snippet": "단종의 유배지로 향하는 배를 타기 위해 두 시간씩 줄을 서고, 상어 한 마리를 보겠다고 부산행 기차에 몸을 실었다. 여행 경비의 절반을 돌려받을 수 있다는 소식에...",
-      "url": "https://www.ajunews.com/view/20261224081126312"
+      "published": "2026-12-28T00:34:38.000Z",
+      "snippet": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3WE0wZW4zOU10RlF3bVEzUE1veHh6MmpKR2ZETkRNNmVlTXNTVFBRM19GOHdLcG83OTBzeFMtbU1BZ2hJUGxhaFA0bGFZb0VROWZvQ0JQdmw4anUzWTg3UXM5UGdJZjJsOU9iNUtR?oc=5"
     },
     {
       "source": "부산일보",
       "mark": "부",
-      "title": "부캉이 떠난 북항 ‘푸드트럭’ 제동",
-      "date": "2026. 12. 20.",
-      "published": "2026-12-20T09:09:09.000Z",
+      "title": "‘부산병’ 확산에 ‘부캉이’ 효과까지…부산 관광 인기, 통신 데이터로 확인",
+      "date": "2026. 12. 28.",
+      "published": "2026-12-28T00:23:50.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByS2VfVFlkRjdQWEQ3TmF4UF9LWTFiSjNxc3d5VHdyWE9raGthdXpNWnZLcGg5T19sWWFzQmFPblZrdDd6TUxZSUxNZzV3ZHItX1hFdWRiZnNMNGh0aW1xMnRVTXpEUlFnb0x4WUk1TlVmMnZnd2o0bw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EZ2ZudEFlV29IVGtqMFVfRkZUdGc0WUdqLVQtSlY1MmFhWVBTZzEyaHRkVV9vWWZHbVlaUHBjZnlnNnFhdUcycEk1Y2J1TE9wOTFWekhJY0tYakpSLVlUOGpEV0UzU3N3MWJVeXZQRElLbTIx?oc=5"
     }
   ]
 }
