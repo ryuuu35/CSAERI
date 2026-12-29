@@ -212,7 +212,7 @@ a{color:inherit; text-decoration:none}
 /* ───────── 4·5. 카드 ───────── */
 .cards{
   display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--u) * 1.3);
-  margin-top:calc(var(--u) * 5.675);
+  margin-top:0;
 }
 .card{display:flex; flex-direction:column; align-items:center; min-height:calc(var(--u) * 49.85); padding:calc(var(--u) * 2.1) calc(var(--u) * 2.4) calc(var(--u) * 2.9); min-width:0}
 .pill{
@@ -372,7 +372,7 @@ a{color:inherit; text-decoration:none}
   .lower .frame{padding-block:28px 32px}
   .stats{width:100%; min-height:0; padding:28px 18px; border-radius:20px}
   .stats p{font-size:clamp(12px, 3.2vw, 15px)}
-  .cards{grid-template-columns:1fr; gap:18px; margin-top:22px}
+  .cards{grid-template-columns:1fr; gap:18px; margin-top:0}
   .glass{border-radius:22px}
   .card{min-height:0; padding:24px 18px 26px}
   .pill{width:147px; height:34px; min-height:0; font-size:10px}
@@ -429,14 +429,6 @@ a{color:inherit; text-decoration:none}
 
 <main class="lower">
   <div class="frame">
-    <!-- 3. 통계 -->
-    <section class="stats glass" aria-label="사진 수집 현황">
-      <p>
-        <span class="total">현재까지 수집된 사진 <span class="count"><b id="count-total">–</b></span>장,</span><br>
-        <span class="today">금일 수집된 사진 <span class="count"><b id="count-today">–</b></span>장</span>
-      </p>
-    </section>
-
     <div class="cards">
       <!-- 4. 새리(CSAERI)란? -->
       <section class="card card--about glass" aria-labelledby="about-h">
@@ -548,33 +540,6 @@ const NEWS = [
     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=887989"
   }
 ];
-
-/* ───────── 수집 현황 ─────────
-   백엔드 연결 후 setPhotoCounts(전체, 금일) 호출 */
-function setPhotoCounts(total, today){
-  const fmt = n => Number(n).toLocaleString("ko-KR");
-  const run = (el, to) => {
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce) { el.textContent = fmt(to); return; }
-    const t0 = performance.now(), d = 1100;
-    const step = t => { const p = Math.min(1, (t - t0) / d); el.textContent = fmt(Math.round(to * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
-  };
-  run(document.getElementById("count-total"), total);
-  run(document.getElementById("count-today"), today);
-}
-window.setPhotoCounts = setPhotoCounts;
-
-/* 수집 현황: Worker /stats (사진+동영상 파일 수, 전체 / 오늘·한국 시간) */
-const STATS_URL = "https://csaeri-submit.ryuyj39.workers.dev/stats";
-(async function loadStats(){
-  try {
-    const res = await fetch(STATS_URL, { cache: "no-store" });
-    if (!res.ok) return;
-    const d = await res.json();
-    if (d.result === "success" && Number.isFinite(d.total) && Number.isFinite(d.today)) setPhotoCounts(d.total, d.today);
-  } catch (_) { /* 실패 시 (–) 유지 */ }
-})();
 
 function renderNews(items, updated, featured = []){
   const list = document.getElementById("news-list");
