@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-29T07:11:59.333Z",
-  "checked": "2026-12-29T07:11:59.333Z",
+  "updated": "2026-12-29T23:29:05.563Z",
+  "checked": "2026-12-29T23:29:05.563Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://www.donga.com/news/Society/article/all/20261229/135281465/1"
     },
     {
-      "source": "부산경남대표방송 KNN 뉴스",
+      "source": "부산일보",
       "mark": "부",
-      "title": "부산연구원, 부산 10대 핫이슈 선정...1위 부캉이",
-      "date": "2026. 12. 29.",
-      "published": "2026-12-28T22:43:00.000Z",
+      "title": "올해 부산 방문객 껑충… `부캉이` 뜬 초량 3동 증가 1위",
+      "date": "2026. 12. 28.",
+      "published": "2026-12-28T09:22:05.000Z",
       "snippet": "",
-      "url": "https://news.knn.co.kr/news/article/196390"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FbnJVbzN4Um15bkp5cWQ1X080Ml93blYwUUxNOHZwT2VweDJyeU5JOXNfS3ZDQjY1RW50Ny0xcHZTaEotaEo1dnMtLVQ0TnpNUUpueE1FbG94VlZLbElrWmZZQjFhYUs3SWZsdkI1ZUxobzJJS096ag?oc=5"
     }
   ]
 }
