@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-29T01:47:18.806Z",
-  "checked": "2026-12-29T01:47:18.806Z",
+  "updated": "2026-12-29T07:11:59.333Z",
+  "checked": "2026-12-29T07:11:59.333Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -26,22 +26,22 @@
   ],
   "items": [
     {
-      "source": "YTN",
-      "mark": "Y",
-      "title": "'늑구'부터 '부캉이'까지...2026년 올해의 동물들",
+      "source": "동아일보",
+      "mark": "동",
+      "title": "부캉이 열풍, BTS 공연 제치고 부산 핫이슈 1위",
       "date": "2026. 12. 29.",
-      "published": "2026-12-28T23:54:00.000Z",
-      "snippet": "올 한해, 울타리를 탈출한 늑대부터 사람 곁에 다가온 흑상어까지 동물들이 세상을 떠들썩하게 했습니다. 2026년 희로애락을 함께 한 동물뉴스, 신지원 기자입니다. 도로 옆 담장을 따라 어슬렁거리는 짐승 한 마리. 지난 4월, 대전 오월드 동물원을 탈출한 수컷 늑대, '늑구'입니다. 사육사의 손에 자라 금세 찾을 것으로 기대했지만, 한 차례 포획망을 벗어난 끝에 9일 만에 대전시 중구 안영동 인근에서 생포됐습니다.",
-      "url": "https://www.ytn.co.kr/_ln/0115_202612290854208732"
+      "published": "2026-12-29T02:10:00.000Z",
+      "snippet": "올해 부산에서 가장 주목받은 이슈는 북항 친수공원에 나타난 흑상어 ‘부캉이’로 조사됐다.부산연구원은 1~12월 지역 연관 뉴스 24만 7055건을 분석하고, 정책패널단과 일반 시민 917명의 설문조사 결과를 반영해 핫이슈 10개를 선정했다고 29일 밝혔다. 순위는 뉴…",
+      "url": "https://www.donga.com/news/Society/article/all/20261229/135281465/1"
     },
     {
-      "source": "부산일보",
+      "source": "부산경남대표방송 KNN 뉴스",
       "mark": "부",
-      "title": "올해 부산 방문객 껑충… `부캉이` 뜬 초량 3동 증가 1위",
-      "date": "2026. 12. 28.",
-      "published": "2026-12-28T09:22:05.000Z",
+      "title": "부산연구원, 부산 10대 핫이슈 선정...1위 부캉이",
+      "date": "2026. 12. 29.",
+      "published": "2026-12-28T22:43:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UR2FObWxONF92WmowN1J6ZDZkMVpLTHFxM3hYd2ZVS1FZSG9ZY1hyRVNFVHE2ZWU0NWszUktnM285M1lIUlk4ZXVZTGlXWFhMWDc2OVd3MnJweXA4MFNGRVl3TDZfRm5rSTQtLUZfNzdWRVlZ?oc=5"
+      "url": "https://news.knn.co.kr/news/article/196390"
     }
   ]
 }
