@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-30T21:16:32.577Z",
-  "checked": "2026-12-30T21:16:32.577Z",
+  "updated": "2026-12-31T10:39:35.289Z",
+  "checked": "2026-12-31T10:39:35.289Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -28,11 +28,11 @@
     {
       "source": "KBS 뉴스",
       "mark": "K",
-      "title": "‘부캉이’ 열풍…달라진 바다가 보낸 신호",
-      "date": "2026. 12. 30.",
-      "published": "2026-12-30T10:26:00.000Z",
+      "title": "160만 명 홀린 ‘부캉이’…이면엔 ‘바다의 경고’",
+      "date": "2026. 12. 31.",
+      "published": "2026-12-30T23:32:00.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yYWZ1YmZhMmNSU2NhanlBT2ZORWJsdGdnOGtiU20wLU5tWEhRV3hiZk0zbC1lSlhhNTFJYnRuVjY5VkRJZWI5Uk9CbGlVWlMyN2FXWk5CaEt4Q2pRWkFCWU5EZWJkdw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcjhmUDhDMHlUVVFSZ3N3LVlCcXV2Q202SENKbWMzSldhOW84dWZHRmFqblJVTzFwbFBfdTdtZGRXME9zWTlIT0dzWGRCRkRTVHg1NWtmQm5lVzA?oc=5"
     },
     {
       "source": "국제신문",
