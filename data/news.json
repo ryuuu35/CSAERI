@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2026-12-31T10:39:35.289Z",
-  "checked": "2026-12-31T10:39:35.289Z",
+  "updated": "2026-12-31T18:39:13.193Z",
+  "checked": "2026-12-31T18:39:13.193Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcjhmUDhDMHlUVVFSZ3N3LVlCcXV2Q202SENKbWMzSldhOW84dWZHRmFqblJVTzFwbFBfdTdtZGRXME9zWTlIT0dzWGRCRkRTVHg1NWtmQm5lVzA?oc=5"
     },
     {
-      "source": "국제신문",
-      "mark": "국",
-      "title": "BTS 제치고…올해 부산 최대 핫이슈는 ‘부캉이 열풍’",
-      "date": "2026. 12. 30.",
-      "published": "2026-12-30T10:19:00.000Z",
+      "source": "부산일보",
+      "mark": "부",
+      "title": "축구장 16개 넓이 매립지… ‘부캉이’로 핫플 부상 [북항 돔 아레나 유치]",
+      "date": "2026. 12. 31.",
+      "published": "2026-12-31T08:24:13.000Z",
       "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR3Q4Z3hkVnRSWXZaZW9jMEQzTlpBX0lCWkFybmxFUHl2NGdWakZMd2NZVE5uM3Y2cHdwVkVadFJ1VDVVZFZ2UGt1QXlqTDhrY1ZIYVhDNk9fcWlvNUFtUXhsOGt5SUtDVHZnaWlJTmFVU3ZXLXBMcW1paXNVeHpTQmp5N1dGaXBlZU1yZ0RB?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6bEV6NWlhQ0Itd2N6dG10THJjZm93Rm16ODZjd2NGZmUyU2lfZkVMdHRyMGZsOWFJSEpPbGtGN1BrZFJqRVpWRTk3emg4amZDTWJaTWd5djZ2TDhLU0kxdUpfaFdyc3U4MTRxX1lUMHk2UG1T?oc=5"
     }
   ]
 }
