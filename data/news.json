@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2027-01-02T05:56:46.626Z",
-  "checked": "2027-01-02T05:56:46.626Z",
+  "updated": "2027-01-02T13:31:32.737Z",
+  "checked": "2027-01-02T13:31:32.737Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcjhmUDhDMHlUVVFSZ3N3LVlCcXV2Q202SENKbWMzSldhOW84dWZHRmFqblJVTzFwbFBfdTdtZGRXME9zWTlIT0dzWGRCRkRTVHg1NWtmQm5lVzA?oc=5"
     },
     {
-      "source": "연합뉴스",
-      "mark": "연",
-      "title": "부산연구원, '부캉이 열풍' 등 부산 10대 핫이슈 선정",
-      "date": "2026. 12. 28.",
-      "published": "2026-12-28T06:48:13.000Z",
-      "snippet": "(부산=연합뉴스) 김선호 기자 = 부산연구원은 올 한해 부산 관련 뉴스 24만여건을 분석하고 정책 패널단과 시민 917명의 설문 결과를 반영해 ...",
-      "url": "https://www.yna.co.kr/view/AKR20261228120200051"
+      "source": "동아일보",
+      "mark": "동",
+      "title": "BTS도 제쳤다… 올 부산 최대 이슈는 흑상어 ‘부캉이’",
+      "date": "2026. 12. 30.",
+      "published": "2026-12-29T19:30:00.000Z",
+      "snippet": "올해 부산에서 가장 주목받은 이슈는 북항 친수공원에 나타난 흑상어 ‘부캉이’로 조사됐다. 부산연구원은 1∼12월 지역 연관 뉴스 24만 7055건을 분석하고, 정책패널단과 일반 시민 917명의 설문조사 결과를 반영해 핫이슈 10개를 선정했다고 29일 밝혔다. 순위는 …",
+      "url": "https://www.donga.com/news/Society/article/all/20261229/135287218/2"
     }
   ]
 }
