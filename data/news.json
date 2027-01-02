@@ -2,8 +2,8 @@
   "query": "부캉이",
   "feed": "https://news.google.com/rss/search?q=%EB%B6%80%EC%BA%89%EC%9D%B4&hl=ko&gl=KR&ceid=KR:ko",
   "featuredQuery": "부캉이 김상화",
-  "updated": "2027-01-01T17:18:15.612Z",
-  "checked": "2027-01-01T17:18:15.612Z",
+  "updated": "2027-01-02T05:56:46.626Z",
+  "checked": "2027-01-02T05:56:46.626Z",
   "featured": [
     {
       "source": "MBC 뉴스",
@@ -35,13 +35,13 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tcjhmUDhDMHlUVVFSZ3N3LVlCcXV2Q202SENKbWMzSldhOW84dWZHRmFqblJVTzFwbFBfdTdtZGRXME9zWTlIT0dzWGRCRkRTVHg1NWtmQm5lVzA?oc=5"
     },
     {
-      "source": "부산일보",
-      "mark": "부",
-      "title": "축구장 16개 넓이 매립지… ‘부캉이’로 핫플 부상 [북항 돔 아레나 유치]",
-      "date": "2026. 12. 31.",
-      "published": "2026-12-31T08:24:13.000Z",
-      "snippet": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1STDJOZm1MNTg5WmFwdWc0dzZHMGVqemFyWHB2bDhvQWloOUoyT0FFSWFUMkpwcXJycmhfU3ZLU3JXWEMzbU1LRUJJdzROb2JDZXBBSDV5VDZmTGliZDU1X2hKNGV1TzlvQ0dRa2wxZTNwdEdoTHJSag?oc=5"
+      "source": "연합뉴스",
+      "mark": "연",
+      "title": "부산연구원, '부캉이 열풍' 등 부산 10대 핫이슈 선정",
+      "date": "2026. 12. 28.",
+      "published": "2026-12-28T06:48:13.000Z",
+      "snippet": "(부산=연합뉴스) 김선호 기자 = 부산연구원은 올 한해 부산 관련 뉴스 24만여건을 분석하고 정책 패널단과 시민 917명의 설문 결과를 반영해 ...",
+      "url": "https://www.yna.co.kr/view/AKR20261228120200051"
     }
   ]
 }
